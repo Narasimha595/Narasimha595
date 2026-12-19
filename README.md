@@ -28,7 +28,7 @@
 - 💼 Python Full Stack Internship at ExcelR Technologies.
 - 🏢 Application Development Internship at Rooman Technologies.
 - 🎯 Open to Software Developer opportunities.
-- 📫 Email: boggulanarasimhareddy@gmail.com
+- 📫 Email: boggulanarasimhareddy02@gmail.com
 
 <br clear="both"/>
 
@@ -40,7 +40,7 @@
   <a href="https://www.linkedin.com/in/boggula-narasimha-reddy">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:boggulanarasimhareddy@gmail.com">
+  <a href="mailto:boggulanarasimhareddy02@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/Narasimha595">
@@ -61,7 +61,7 @@
 ### Frameworks & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django,flask,bootstrap"/>
+  <img src="https://skillicons.dev/icons?i=django,flask,"/>
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
 </p>
 
